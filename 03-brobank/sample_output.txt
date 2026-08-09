@@ -1,0 +1,64 @@
+Starting Balance:
+
+Password:
+        Wrong!
+Quit?(Y/N): 
+
+Password:
+        Correct!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice:
+Amount:
+
+        New Balance: 1500.00
+        Successfully Deposited!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: 
+Amount: 
+
+        New Balance: 1000.00
+        Successfully Withdrawed!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: 
+Balance : 
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: 
+
+Transactions:
+|          Date:|     Type:| Balance: |  Amount: |
+|    Aug  8 2026|   deposit|   1500.00|   1000.00|
+|    Aug  8 2026|  withdraw|   1000.00|    500.00|
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: 
+
+        Quiting... 

@@ -1,0 +1,167 @@
+//trying to test all edge cases
+
+Files..> gcc -Wall -Wextra -Wpedantic -std=c11 main.c bank.c Bank_FSM.c -o brobank
+Files..> ./brobank
+Starting Balance: mistake
+Files..> ./brobank
+Starting Balance: 100000
+
+Password: mistake
+        Wrong!
+Quit?(Y/N): mistake
+
+Password: 123
+        Wrong!
+Quit?(Y/N): Y
+
+
+        Quiting... 
+Files..> ./brobank
+Starting Balance: 500
+
+Password: 124
+        Correct!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: d
+Amount: 1000
+
+        New Balance: 1500.00
+        Successfully Deposited!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: d
+Amount: -1
+
+        Deposit Amount Rejected
+        Unsuccessful Deposit.
+        Reloading...
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: d
+Amount: mistake
+
+        Error: Please Reset
+        Reloading...
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: w
+Amount: 500
+
+        New Balance: 1000.00
+        Successfully Withdrawed!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: w
+Amount: -1
+
+        Deposit Amount Rejected
+        Unsuccessful Withdraw.
+        Reloading...
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: w
+Amount: mistake
+
+        Error: Please Reset
+        Reloading...
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: b
+Balance : $1000.00
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: t
+
+Transactions:
+|          Date:|     Type:| Balance: |  Amount: |
+|    Aug  8 2026|   deposit|   1500.00|   1000.00|
+|    Aug  8 2026|  withdraw|   1000.00|    500.00|
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: P
+Invalid choice
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: q
+
+        Quiting... 
+        
+Files..> ./brobank
+Starting Balance: 500
+
+Password: 124
+        Correct!
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: w
+Amount: 1000
+
+        Deposit Amount Rejected
+        Unsuccessful Withdraw.
+        Reloading...
+
+                Menu:
+         [D] Deposit 
+         [W] Withdraw 
+         [B] Balance
+         [T] View Transactions
+         [Q] Quit
+Choice: q
+
+        Quiting... 
